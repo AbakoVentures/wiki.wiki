@@ -30,6 +30,8 @@ Alli se puede elegir un keypair previamente creado para el ambiente. Luego de es
 
 La instancia no tiene nada en home,
 La aplicación corriendo se encuentra en:
+
 `/var/app/current`
+
 con los procesos `npm` y node `./bin/www` iniciados.
 

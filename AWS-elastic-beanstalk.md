@@ -12,7 +12,7 @@ Ademas se necesito instalar boto en python, python no tenia pip entonces
 
 ## Importante
 el Servidor se inicia con
->  ** npm start **
+>   npm start 
 
 Debido a que esto ccambio, como parece que amazon no ha tenido el cambio en cuenta tampoco, entonces toca
 tener en cuenta [esto](http://stackoverflow.com/questions/22795357/502-bad-gateway-deploying-express-generator-template-on-elastic-beanstalk)

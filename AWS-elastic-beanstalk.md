@@ -20,3 +20,13 @@ donde, en otras palabras dice que amazon llama a _node app.js_ que era lo que se
 a otra cosa, y relacionar este cambio en el archivo .`/bin/www`
 
 
+Para poder accesar al servidor que se inicia con elastic, se debe en la pagina de configuración del ambiente ir a la configuración de las instancias.
+Alli se puede elegir un keypair previamente creado para el ambiente. Luego de esto, el sistema se recargara y ya se podrá conectar a la instancia de la forma normal.
+
+`ssh -i <.pem>  ec2-user@<ip>`
+
+La instancia no tiene nada en home,
+La aplicación corriendo se encuentra en:
+`/var/app/current`
+con los procesos `npm` y node `./bin/www` iniciados.
+

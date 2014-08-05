@@ -14,11 +14,22 @@ Ademas se necesito instalar boto en python, python no tenia pip entonces
 el Servidor se inicia con
 >   npm start 
 
-Debido a que esto ccambio, como parece que amazon no ha tenido el cambio en cuenta tampoco, entonces toca
+Debido a que este cambio, como parece que amazon no ha tenido el cambio en cuenta tampoco, entonces toca
 tener en cuenta [esto](http://stackoverflow.com/questions/22795357/502-bad-gateway-deploying-express-generator-template-on-elastic-beanstalk)
 
 donde, en otras palabras dice que amazon llama a _node app.js_ que era lo que se hacia antes y luego si a _npm start_, entonces  creo que quedan los dos servidores arriba y causa problemas. Para esto se debe cambiar el nombre de  _app.js _ 
 a otra cosa, y relacionar este cambio en el archivo .`/bin/www`
+#Subir la app
+La app se puede subir como un zip por medio de la interfaz grafica de amazon (sip de los contenidos de la carpeta principal)
+
+O por medio de la consola, para esto se necesita tener Eb en el path: [Eb comandline tools](http://aws.amazon.com/code/6752709412171743)
+y en general seguir los pasos de la sección 3 en adelante [aqui](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_nodejs_express.html)
+
+Para subir, se debe hacer un comit con git
+`git add .`
+`git commit -m "Comentario del commit"`
+`git aws.push`
+
 
 ***
 

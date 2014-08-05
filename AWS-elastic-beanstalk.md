@@ -35,3 +35,13 @@ La aplicación corriendo se encuentra en:
 
 con los procesos `npm` y node `./bin/www` iniciados.
 
+# Base de datos
+
+Se usa una base de datos RDS
+El servidor de aplicaciones luego tiene en sus variables de entorno los valores del la base de datos.
+ `` RDS_HOSTNAME``
+  ``RDS_USERNAME``
+  ``RDS_PASSWORD``
+  ``RDS_PORT``
+
+Por lo tanto para realizar pruebas locales sobre uno de estos servidores, se deben configurar estos valores en el entorno (export)

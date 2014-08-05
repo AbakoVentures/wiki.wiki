@@ -26,9 +26,12 @@ O por medio de la consola, para esto se necesita tener Eb en el path: [Eb comand
 y en general seguir los pasos de la sección 3 en adelante [aqui](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_nodejs_express.html)
 
 Para subir, se debe hacer un comit con git
+
 `git add .`
-`git commit -m "Comentario del commit"`
-`git aws.push`
+
+ `git commit -m "Comentario del commit"`
+
+ `git aws.push`
 
 
 ***

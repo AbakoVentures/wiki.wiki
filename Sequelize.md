@@ -41,3 +41,8 @@ Con esto se logra, que las tablas mantengan su nombre y no se les agreguen plura
 También que no use los timestamps que por defecto usa para cada registro.
 
 Por ultimo adicionar la correspondencia para la relacion muchos a uno o uno a muchos. (has o belongsTo)
+
+## Busqueda
+PAra la busqueda
+
+se usa find, y se debe hacer un include de las relaciones que se desean cargar.

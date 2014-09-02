@@ -8,7 +8,7 @@ Luego en una ssh se asegura que el pem tenga permisos 400
 
 Luego se conecta por ssh
 
-`ssh -i awsTierTest1.pem ubuntu@54.210.47.251`
+`ssh -i <nombre>.pem ubuntu@54.210.47.251`
 
 
 Despues de lanzar por primera vez la instancia se ve este problema

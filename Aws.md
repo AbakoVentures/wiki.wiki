@@ -4,7 +4,7 @@ Se baja el .pem
 
 Luego en una ssh se asegura que el pem tenga permisos 400
 
-`chmod 400 awsTierTest1.pem`
+`chmod 400 <nombre>.pem`
 
 Luego se conecta por ssh
 

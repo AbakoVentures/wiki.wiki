@@ -49,6 +49,10 @@ La aplicación corriendo se encuentra en:
 
 con los procesos `npm` y node `./bin/www` iniciados.
 
+logs en:
+
+`/var/log/nodejs/nodejs.log`
+
 # Base de datos
 
 Se usa una base de datos RDS

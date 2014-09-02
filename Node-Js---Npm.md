@@ -13,3 +13,6 @@ es para obtener ids unicos para los usuarios en un ambiente distribuido
 
 ## async
 para hacer cosas asyncronicas
+
+## Subir imagenes
+https://devcenter.heroku.com/articles/s3-upload-node

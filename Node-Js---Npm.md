@@ -16,3 +16,5 @@ para hacer cosas asyncronicas
 
 ## Subir imagenes
 https://devcenter.heroku.com/articles/s3-upload-node
+
+## npm install <programa> --save

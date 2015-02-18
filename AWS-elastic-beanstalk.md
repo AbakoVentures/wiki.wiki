@@ -53,6 +53,10 @@ logs en:
 
 `/var/log/nodejs/nodejs.log`
 
+Ejecutable de node en 
+
+`/opt/elasticbeanstalk/node-install/node-v0.10.26-linux-x86/`
+
 # Base de datos
 
 Se usa una base de datos RDS
